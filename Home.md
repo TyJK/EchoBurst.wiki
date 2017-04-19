@@ -6,17 +6,17 @@ This wiki will hold all meeting minutes, links to resources, and any other usefu
 
 
 
-## Goals
+### Goals
 
 
-## Gitter and Etherpad
+### Gitter and Etherpad
 
 [Gitter](https://gitter.im/EchoBurst/Lobby)
 
 [EtherPad](https://public.etherpad-mozilla.org/p/EchoBurst)
 
 
-## Open Canvas 
+### Open Canvas 
 
 
-## Resources
+### Resources
