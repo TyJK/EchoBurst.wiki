@@ -24,7 +24,9 @@ People who might have insight:
 Action points:
    * Define toxicity (Felicia)
    * Do research:
+
    ⋅⋅* How are others doing toxicity ratings? 
+
    ⋅⋅* How are others doing political leaning? (Ayo)
    * If we open up: Start a narrative: This is what we are doing this is how you can be part of it! proposals?
    * Start prototyping ideas of how to gamify political discussion? 
