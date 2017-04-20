@@ -16,5 +16,5 @@ This wiki will hold all meeting minutes, links to resources, and any other usefu
 
 
 ### Contact Us
-[Gitter](https://gitter.im/EchoBurst/Lobby)
-[EtherPad](https://public.etherpad-mozilla.org/p/EchoBurst)
+* [Gitter](https://gitter.im/EchoBurst/Lobby)
+* [EtherPad](https://public.etherpad-mozilla.org/p/EchoBurst)
