@@ -4,16 +4,9 @@ This wiki will hold all meeting minutes, links to resources, and any other usefu
 
 ### [Meeting Minutes](https://github.com/TyJK/EchoBurst/wiki/Meeting-Minutes)
 
-
-### Goals
-
-
-
-### Open Canvas 
-
+### Our Open Canvas 
 
 ### Resources
-
 
 ### Contact Us
 * [Gitter](https://gitter.im/EchoBurst/Lobby)
