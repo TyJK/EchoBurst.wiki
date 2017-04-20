@@ -1,0 +1,36 @@
+# Resources 
+
+This resource page is meant to collect all interesting or potentially useful documents pertaining to the various fields that will be drawn from in the making of the EchoBurst browser extension. 
+
+## Sentiment Analysis and Natural Language Processing
+The primary driver of the EchoBurst extension, that we hope to use to classify comments based on political leaning and how constructive/toxic they are. 
+
+* #### Similar Communities
+  * [Change My View Subreddit](https://www.reddit.com/r/changemyview/): Users of this subreddit post in the hopes of having their established view changed. They, and other commenters, can then award 'Deltas' (the mathematical symbol for change) to the comments that were most persuasive. This could be utilized to create a dataset of what constitutes a persuasive comment, using the Delta measure as a label. 
+
+* #### APIs
+  * [Google's Perspective API](https://www.perspectiveapi.com): This API is able to detect and flag toxic comments, with some success. 
+    * [Dangerous Minds Article on Perspective](http://dangerousminds.net/comments/googles_new_toxic-language_algorithm_is_surprisingly_terrible_at_detecting_)
+    * [Popular Mechanics Article on Perspective](http://www.popularmechanics.com/technology/a25379/perspective-ai-google-comment-filter/)
+
+* #### Research Articles
+  * [Research on Determining Political Learning Using Sentiment Analysis](http://nclab.kaist.ac.kr/papers/Conference/politics_of_comments.pdf)
+  * [Research on Teaching Computers to Detect Sarcasm (Abstract Only)](https://www.sciencedirect.com/science/article/pii/S0306457314000661)
+  * [Article on Predicting Political Leaning Using Text Analysis](http://odintext.com/blog/text-analysis-predicts-your-politics-without-asking/)
+  * [Identifying Partisan Slant in News Articles](https://link.springer.com/chapter/10.1007/978-3-319-47880-7_16): 
+
+
+## Datasets and Data Collection
+We will need to collect substantial data sets in order to properly train our model to recognize political leaning and toxicity/constructiveness. 
+
+* #### Datasets
+  * [All of Reddit](https://www.reddit.com/r/bigquery/comments/3cej2b/17_billion_reddit_comments_loaded_on_bigquery/): A dataset consisting of over 17 billion comments taken from reddit. __Unlabeled__
+  * [Reddit (May 2015)](https://www.kaggle.com/reddit/reddit-comments-may-2015): A small subset of the previously mentioned dataset. __Unlabeled__
+* #### Data Collection Tools
+  * [Comment Scraper Tool](http://www.scrapebox.com/comment-scraper): If we wish to scrape and test target web pages, this tool may be useful and more quickly implemented than a custom scraper. 
+
+## Cognitive Biases
+In order to create a system that opens minds, we must understand them, and why they close off into echo chambers in the first place. Biases, particularly confirmation bias are well researched subjects and we must leverage this research to guide our approach. 
+
+## Gamification
+We will need to create a system that creates enough reward an incentive to keep people engaged with comments they might find distasteful, and certainly disagreeable. Gamification is one possible way to do this, and encompasses a wide range of approaches.
