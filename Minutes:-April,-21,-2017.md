@@ -12,10 +12,10 @@
 
 # Things to do:
 
- ## Broad Categories of Things to Do:
+ # Broad Categories of Things to Do:
 
-	### Networking: 
-                #### Find Experts in: 
+	## Networking: 
+                ### Find Experts in: 
 		* NLP and Sentiment Analysis
 	        * Gamification
 		* Linguistics?
