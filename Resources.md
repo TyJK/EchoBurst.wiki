@@ -29,7 +29,7 @@ We will need to collect substantial data sets in order to properly train our mod
 * #### Data Collection Tools
   * [Comment Scraper Tool](http://www.scrapebox.com/comment-scraper): If we wish to scrape and test target web pages, this tool may be useful and more quickly implemented than a custom scraper. 
 
-  *[Tumblr xKit extension](http://www.xkit.info/seven/download/): Tumblr has an extension called xKit that allows users to target certain words and any posts with those target words will not show up on their newsfeed. I wouldn't call it a Data Collection Tool, but I wasn't sure where else to put it. It's just interesting to look at.  [Here is a page with it's features](http://www.xkit.info/seven/features/):.
+  *[Tumblr xKit extension](http://www.xkit.info/seven/download/): Tumblr has an extension called xKit that allows users to target certain words and any posts with those target words will not show up on their newsfeed. I wouldn't call it a Data Collection Tool, but I wasn't sure where else to put it. It's just interesting to look at. [Here is a page with it's features](http://www.xkit.info/seven/features/).
 
 ## Cognitive Biases
 In order to create a system that opens minds, we must understand them, and why they close off into echo chambers in the first place. Biases, particularly confirmation bias are well researched subjects and we must leverage this research to guide our approach. 
