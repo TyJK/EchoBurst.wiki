@@ -37,5 +37,5 @@ In order to create a system that opens minds, we must understand them, and why t
 ## Gamification
 We will need to create a system that creates enough reward an incentive to keep people engaged with comments they might find distasteful, and certainly disagreeable. Gamification is one possible way to do this, and encompasses a wide range of approaches.
 
-* #### Marketing
+## Marketing
  * [Product Hunt](https://www.producthunt.com)
