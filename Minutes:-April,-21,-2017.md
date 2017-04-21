@@ -35,7 +35,7 @@
   * Lastly, we can scrape it ourselves and label it. If we do this, we can create a preliminary model and then correct it manually.
 
 * ### Rework the Comment Labeler Program 	
-  *### For: Tyler
+  * ### For: Tyler
   * Make it easier to load different data sets, and easier to see and correct labels. Maybe a less linear interface?
   * Ensure that it’s user friendly, but we’ll probably keep it within the inner circle. 
 
