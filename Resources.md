@@ -18,6 +18,7 @@ The primary driver of the EchoBurst extension, that we hope to use to classify c
   * [Research on Teaching Computers to Detect Sarcasm (Abstract Only)](https://www.sciencedirect.com/science/article/pii/S0306457314000661)
   * [Article on Predicting Political Leaning Using Text Analysis](http://odintext.com/blog/text-analysis-predicts-your-politics-without-asking/)
   * [Identifying Partisan Slant in News Articles](https://link.springer.com/chapter/10.1007/978-3-319-47880-7_16): 
+  * [Article on Twitter Comments after George Tiller's Shooting (Abortion)] (https://www.danah.org/papers/2010/BSTS-TwitterPolarization.pdf)
 
 
 ## Datasets and Data Collection
@@ -29,8 +30,8 @@ We will need to collect substantial data sets in order to properly train our mod
    * [Kaggle](www.kaggle.com): for supervised datasets.
 * #### Data Collection Tools
   * [Comment Scraper Tool](http://www.scrapebox.com/comment-scraper): If we wish to scrape and test target web pages, this tool may be useful and more quickly implemented than a custom scraper. 
-
   * [Tumblr xKit extension](http://www.xkit.info/seven/download/): Tumblr has an extension called xKit that allows users to  target certain words and any posts with those target words will not show up on their newsfeed. I wouldn't call it a Data Collection Tool, but I wasn't sure where else to put it. It's just interesting to look at. [Here is a page with it's features](http://www.xkit.info/seven/features/). I encourage you all to go to xKit's tip page and check out the Blacklist and Whitelist posts features.
+  * [Data Visualized Structurally] (https://knoema.com/)
 
 ## Cognitive Biases
 In order to create a system that opens minds, we must understand them, and why they close off into echo chambers in the first place. Biases, particularly confirmation bias are well researched subjects and we must leverage this research to guide our approach. 
