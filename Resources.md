@@ -28,7 +28,7 @@ We will need to collect substantial data sets in order to properly train our mod
   * [All of Reddit](https://www.reddit.com/r/bigquery/comments/3cej2b/17_billion_reddit_comments_loaded_on_bigquery/): A dataset consisting of over 17 billion comments taken from reddit. __Unlabeled__
   * [Reddit (May 2015)](https://www.kaggle.com/reddit/reddit-comments-may-2015): A small subset of the previously mentioned dataset. __Unlabeled__
   * [Kaggle](www.kaggle.com): for supervised datasets.
-  * [Data Visualized Structurally](https://knoema.com/)
+  * [Knoema - Data Visualized Structurally](https://knoema.com/)
 
 * #### Data Collection Tools
   * [Comment Scraper Tool](http://www.scrapebox.com/comment-scraper): If we wish to scrape and test target web pages, this tool may be useful and more quickly implemented than a custom scraper. 
