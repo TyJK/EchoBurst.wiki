@@ -5,8 +5,9 @@ This resource page is meant to collect all interesting or potentially useful doc
 ## Sentiment Analysis and Natural Language Processing
 The primary driver of the EchoBurst extension, that we hope to use to classify comments based on political leaning and how constructive/toxic they are. 
 
-* #### Similar Communities
+* #### Helpful Communities
   * [Change My View Subreddit](https://www.reddit.com/r/changemyview/): Users of this subreddit post in the hopes of having their established view changed. They, and other commenters, can then award 'Deltas' (the mathematical symbol for change) to the comments that were most persuasive. This could be utilized to create a dataset of what constitutes a persuasive comment, using the Delta measure as a label. 
+  * [SemEval - International Workshop on Semantic Evaluation](http://alt.qcri.org/semeval2017/)
 
 * #### APIs
   * [Google's Perspective API](https://www.perspectiveapi.com): This API is able to detect and flag toxic comments, with some success. 
@@ -19,6 +20,7 @@ The primary driver of the EchoBurst extension, that we hope to use to classify c
   * [Article on Predicting Political Leaning Using Text Analysis](http://odintext.com/blog/text-analysis-predicts-your-politics-without-asking/)
   * [Identifying Partisan Slant in News Articles](https://link.springer.com/chapter/10.1007/978-3-319-47880-7_16): 
   * [Article on Twitter Comments about Abortion after George Tiller's Shooting](https://www.danah.org/papers/2010/BSTS-TwitterPolarization.pdf)
+  * [Article on "Stance" Dataset](http://www.lrec-conf.org/proceedings/lrec2016/pdf/232_Paper.pdf)
 
 
 ## Datasets and Data Collection
@@ -27,8 +29,10 @@ We will need to collect substantial data sets in order to properly train our mod
 * #### Datasets
   * [All of Reddit](https://www.reddit.com/r/bigquery/comments/3cej2b/17_billion_reddit_comments_loaded_on_bigquery/): A dataset consisting of over 17 billion comments taken from reddit. __Unlabeled__
   * [Reddit (May 2015)](https://www.kaggle.com/reddit/reddit-comments-may-2015): A small subset of the previously mentioned dataset. __Unlabeled__
+  * [Up-to-date Reddit Dataset](http://files.pushshift.io/)
   * [Kaggle](www.kaggle.com): for supervised datasets.
   * [Knoema - Data Visualized Structurally](https://knoema.com/)
+  * [Stance Dataset by Saif M. Mohammad](http://saifmohammad.com/WebPages/StanceDataset.htm)
 
 * #### Data Collection Tools
   * [Comment Scraper Tool](http://www.scrapebox.com/comment-scraper): If we wish to scrape and test target web pages, this tool may be useful and more quickly implemented than a custom scraper. 
