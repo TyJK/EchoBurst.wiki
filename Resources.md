@@ -5,6 +5,9 @@ This resource page is meant to collect all interesting or potentially useful doc
 ## Sentiment Analysis and Natural Language Processing
 The primary driver of the EchoBurst extension, that we hope to use to classify comments based on political leaning and how constructive/toxic they are. 
 
+* ### Personal Research
+  * [Word2Vec, LDA and Doc2Vec Research](https://github.com/TyJK/EchoBurst/wiki/Resources/Personal_Research)
+
 * #### Helpful Communities
   * [Change My View Subreddit](https://www.reddit.com/r/changemyview/): Users of this subreddit post in the hopes of having their established view changed. They, and other commenters, can then award 'Deltas' (the mathematical symbol for change) to the comments that were most persuasive. This could be utilized to create a dataset of what constitutes a persuasive comment, using the Delta measure as a label. 
   * [SemEval - International Workshop on Semantic Evaluation](http://alt.qcri.org/semeval2017/)
@@ -37,6 +40,9 @@ We will need to collect substantial data sets in order to properly train our mod
 * #### Data Collection Tools
   * [Comment Scraper Tool](http://www.scrapebox.com/comment-scraper): If we wish to scrape and test target web pages, this tool may be useful and more quickly implemented than a custom scraper. 
   * [Tumblr xKit extension](http://www.xkit.info/seven/download/): Tumblr has an extension called xKit that allows users to  target certain words and any posts with those target words will not show up on their newsfeed. I wouldn't call it a Data Collection Tool, but I wasn't sure where else to put it. It's just interesting to look at. [Here is a page with it's features](http://www.xkit.info/seven/features/). I encourage you all to go to xKit's tip page and check out the Blacklist and Whitelist posts features.
+  * [Scrapy Python Web Scraping Library](https://scrapy.org)
+  * [Portia Web Scraping Tool](https://scrapinghub.com/portia/)
+  * [Import.io Web Scraping Tool](https://www.import.io/signup/)
 
 ## Cognitive Biases
 In order to create a system that opens minds, we must understand them, and why they close off into echo chambers in the first place. Biases, particularly confirmation bias are well researched subjects and we must leverage this research to guide our approach. 
