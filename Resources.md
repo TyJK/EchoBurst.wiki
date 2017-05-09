@@ -6,7 +6,7 @@ This resource page is meant to collect all interesting or potentially useful doc
 The primary driver of the EchoBurst extension, that we hope to use to classify comments based on political leaning and how constructive/toxic they are. 
 
 * ### Personal Research
-  * [Word2Vec, LDA and Doc2Vec Research](https://github.com/TyJK/EchoBurst/wiki/Resources/Personal_Research)
+  * [Word2Vec, LDA and Doc2Vec Research](https://github.com/TyJK/EchoBurst/wiki/Personal-Research)
 
 * #### Helpful Communities
   * [Change My View Subreddit](https://www.reddit.com/r/changemyview/): Users of this subreddit post in the hopes of having their established view changed. They, and other commenters, can then award 'Deltas' (the mathematical symbol for change) to the comments that were most persuasive. This could be utilized to create a dataset of what constitutes a persuasive comment, using the Delta measure as a label. 
