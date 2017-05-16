@@ -1,1 +1,3 @@
 [Progress Report #1 (May 5th)](https://github.com/TyJK/EchoBurst/wiki/Progress-Report-%231)
+
+[Progress Report #2 (May 15th)](https://github.com/TyJK/EchoBurst/wiki/Progress-Report-%232-(May-15th))
